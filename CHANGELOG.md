@@ -1,3 +1,4 @@
+- 2026-12-14: dependency notes refreshed for the latest toolchain
 - 2026-12-07: routine check: README examples verified against the current release
 ## v0.2.0 - 2026-11-30
 - Maintenance release: documentation refresh and small fixes.
