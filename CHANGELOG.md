@@ -1,3 +1,4 @@
+- 2026-12-28: verified the default configuration works with the current version
 ## v0.3.0 - 2026-12-21
 - Maintenance release: reviewed open issues, nothing actionable.
 - 2026-12-14: dependency notes refreshed for the latest toolchain
